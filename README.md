@@ -4,7 +4,7 @@ A multi-page NBA analytics dashboard built with Streamlit and the `nba_api` libr
 Pulls live data from the NBA Stats API and visualizes standings, team trends, player stats,
 and shot charts with interactive Plotly charts.
 
-**[Live Demo →](https://danjocorona-nba-dashboard.streamlit.app)**
+**[Live Demo →](https://nba-dashboard-danjo.streamlit.app/)**
 
 ---
 
